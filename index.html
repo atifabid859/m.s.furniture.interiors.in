@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M.S Furniture &amp; Interiors | Custom Furniture, Interiors, Sofa Work in Mumbai</title>
+  <meta name="description" content="Custom furniture, interior design and all types of sofa work. Showroom at Two Tank, Mumbai.">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#home"><i class="fa-solid fa-couch"></i><span><b>M.S FURNITURE &amp; INTERIORS</b><small>Furniture · Interiors · Your Style</small></span></a>
+    <div class="d-flex align-items-center gap-3 order-lg-last">
+      <button class="icon-btn" id="searchToggle" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <button class="navbar-toggler border-0 shadow-none" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto me-lg-3">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="#collection">Collection</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="search-bar" id="searchBar"><div class="container"><input type="search" id="searchInput" class="form-control" placeholder="Search sofa, bed, dining, curtains…" aria-label="Search"></div></div>
+</nav>
+
+<!-- HERO -->
+<header id="home" class="hero d-flex align-items-center">
+  <div class="container hero-content">
+    <h1>Furniture &amp; Interiors,<br><em>Made for Your Home</em></h1>
+    <p class="lead">Custom Furniture · Interior Design · All Types of Sofa Work</p>
+    <a href="#collection" class="btn btn-brand btn-lg">Explore Collection <i class="fa-solid fa-arrow-right ms-2"></i></a>
+  </div>
+</header>
+
+<!-- CATEGORIES -->
+<section id="categories" class="section pb-0">
+  <div class="container"><div class="row g-3 g-lg-4" id="categoryGrid"></div></div>
+</section>
+
+<!-- CUSTOM WORK -->
+<section class="section">
+  <div class="container">
+    <div class="row align-items-center g-4 g-lg-5">
+      <div class="col-md-6">
+        <p class="kicker"><span></span>Made to match</p>
+        <h2>Your Style</h2>
+        <p class="text-muted fs-5">Custom furniture, beautiful interiors and modern designs for every space in your home.</p>
+        <a href="#contact" class="btn btn-brand">View Custom Work <i class="fa-solid fa-arrow-right ms-2"></i></a>
+      </div>
+      <div class="col-md-6"><img src="images/custom.jpg" alt="Custom TV unit and wardrobe" class="img-fluid rounded-4 shadow-sm" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="container"><div class="row g-4">
+    <div class="col-6 col-lg-3"><div class="feature"><i class="fa-solid fa-shield-halved"></i><h6>Premium Quality</h6><p>Long lasting comfort</p></div></div>
+    <div class="col-6 col-lg-3"><div class="feature"><i class="fa-solid fa-ruler-combined"></i><h6>Custom Design</h6><p>As per your space</p></div></div>
+    <div class="col-6 col-lg-3"><div class="feature"><i class="fa-solid fa-truck"></i><h6>On-Time Delivery</h6><p>With professional setup</p></div></div>
+    <div class="col-6 col-lg-3"><div class="feature"><i class="fa-regular fa-handshake"></i><h6>Trusted Service</h6><p>Your satisfaction, our priority</p></div></div>
+  </div></div>
+</section>
+
+<!-- COLLECTION -->
+<section id="collection" class="section bg-cream">
+  <div class="container">
+    <div class="section-head"><h2>Our Collection</h2><p>Browse our work. Prices depend on size, fabric and finish, so message us for a quote.</p></div>
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="Sofa">Sofa</button>
+      <button class="filter-btn" data-filter="Bedroom">Bedroom</button>
+      <button class="filter-btn" data-filter="Dining">Dining</button>
+      <button class="filter-btn" data-filter="Curtains">Curtains &amp; Interiors</button>
+    </div>
+    <div class="row g-4" id="productGrid"></div>
+    <p class="text-center text-muted mt-4 d-none" id="noResults">Nothing matches your search. Try another word or category.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+  <div class="container">
+    <div class="section-head"><h2>Repair &amp; Maintenance Services</h2><p>We also fix, refresh and maintain what you already own.</p></div>
+    <div class="row g-4" id="serviceGrid"></div>
+  </div>
+</section>
+
+<!-- SHOWROOM STRIP -->
+<section class="showroom">
+  <div class="container d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+    <div class="d-flex gap-3 align-items-start"><i class="fa-solid fa-location-dot"></i>
+      <div><strong>Visit Our Showroom</strong><br>Chawl No. 27, Shop No. 05, Haji Kasam Chawl, Maulana Shaukat Ali Road, Two Tank, Mumbai – 400008</div></div>
+    <div class="tagline">Better Spaces,<br>Happier Lives</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="section-head"><h2>Get a Free Quote</h2><p>Tell us what you need. Your message opens in WhatsApp, ready to send.</p></div>
+    <div class="row g-5">
+      <div class="col-lg-7">
+        <form id="contactForm" novalidate><div class="row g-3">
+          <div class="col-md-6"><input type="text" id="cName" class="form-control" placeholder="Your name"><div class="invalid-feedback">Please enter your name.</div></div>
+          <div class="col-md-6"><input type="tel" id="cPhone" class="form-control" placeholder="Phone number"><div class="invalid-feedback">Enter a valid 10-digit phone number.</div></div>
+          <div class="col-12"><select id="cSubject" class="form-select"><option value="">What do you need?</option><option>Sofa work</option><option>Bedroom furniture</option><option>Dining furniture</option><option>Curtains &amp; blinds</option><option>Repair &amp; maintenance</option><option>Other</option></select><div class="invalid-feedback">Please choose a topic.</div></div>
+          <div class="col-12"><textarea id="cMessage" rows="4" class="form-control" placeholder="Size, fabric, colour or any detail"></textarea><div class="invalid-feedback">Please write at least 10 characters.</div></div>
+          <div class="col-12"><button type="submit" class="btn btn-brand btn-lg"><i class="fa-brands fa-whatsapp me-2"></i>Send on WhatsApp</button></div>
+        </div></form>
+        <div id="contactMsg" class="form-msg" role="status"></div>
+      </div>
+      <div class="col-lg-5">
+        <div class="contact-info">
+          <div><i class="fa-solid fa-location-dot"></i><span><b>Showroom</b><br>Chawl No. 27, Shop No. 05, Haji Kasam Chawl, Maulana Shaukat Ali Road, Two Tank, Mumbai – 400008</span></div>
+          <div><i class="fa-solid fa-warehouse"></i><span><b>Second location</b><br>Gala No. 6, Khalli Compound, New India Market, Near Rahat Hotel, K.J.B. Compound, A-6, Kherani Road, Sakinaka, Mumbai – 400072</span></div>
+          <div><i class="fa-solid fa-phone"></i><span><a href="tel:+919026279351">9026279351</a> / <a href="tel:+919702279351">9702279351</a></span></div>
+          <div><i class="fa-solid fa-envelope"></i><a href="mailto:ms8669292@gmail.com">ms8669292@gmail.com</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5"><a class="navbar-brand" href="#home"><i class="fa-solid fa-couch"></i><span><b>M.S FURNITURE &amp; INTERIORS</b></span></a><p class="mt-3">Custom furniture, interiors and sofa work for homes across Mumbai.</p></div>
+      <div class="col-6 col-lg-3"><h6>Quick Links</h6><ul><li><a href="#home">Home</a></li><li><a href="#collection">Collection</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div class="col-6 col-lg-4"><h6>Categories</h6><ul><li>Sofa</li><li>Bedroom</li><li>Dining</li><li>Curtains &amp; Interiors</li></ul></div>
+    </div>
+    <div class="copyright">© <span id="year"></span> M.S Furniture &amp; Interiors. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- Sticky call / WhatsApp bar -->
+<div class="cta-bar">
+  <a href="tel:+919026279351"><i class="fa-solid fa-phone"></i><span><small>Call Now</small>9026279351 / 9702279351</span></a>
+  <a href="https://wa.me/919026279351?text=Hello%20M.S%20Furniture%20%26%20Interiors%2C%20I%20want%20to%20enquire." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span><small>WhatsApp</small>9026279351 / 9702279351</span></a>
+</div>
+
+<div class="toast-wrap"><div id="toast" class="toast border-0" role="alert"><div class="d-flex"><div class="toast-body" id="toastBody"></div></div></div></div>
+<button id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
