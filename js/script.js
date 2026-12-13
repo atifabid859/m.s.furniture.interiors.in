@@ -29,9 +29,9 @@
     { id: 15, name: 'Custom TV Unit', cat: 'Curtains', rating: 5, img: 'images/curtains-4.jpg' },
     { id: 16, name: 'Sliding Wardrobe', cat: 'Curtains', rating: 4.5, img: 'images/curtains-5.jpg' },
     { id: 17, name: 'Designer Accent Chair', cat: 'Chairs', rating: 4.5, img: 'images/image-31.jpeg' },
-    { id: 18, name: 'Designer Accent Chair', cat: 'Chairs', rating: 4.5, img: 'images/image-39.jpeg' },
-    { id: 19, name: 'Designer Accent Chair', cat: 'Chairs', rating: 4.5, img: 'images/image-43.jpeg' },
-    { id: 20, name: 'Designer Accent Chair', cat: 'Chairs', rating: 4.5, img: 'images/image-54.jpeg' }
+    { id: 17, name: 'Designer Accent Chair', cat: 'Chairs', rating: 4.5, img: 'images/image-39.jpeg' },
+    { id: 17, name: 'Designer Accent Chair', cat: 'Chairs', rating: 4.5, img: 'images/image-43.jpeg' },
+    { id: 17, name: 'Designer Accent Chair', cat: 'Chairs', rating: 4.5, img: 'images/image-54.jpeg' }
   ];
   const services = [
     ['fa-chair', 'Chairs & Sofa Repairing'], ['fa-bed', 'Mattress & Headboard'],
