@@ -27,8 +27,8 @@ a{text-decoration:none}
 
 /* Hero */
 /* hero photo sits on the right; navy fills the left so the headline stays readable */
-.hero{min-height:78vh;color:#fff;background:linear-gradient(90deg,var(--navy) 0%,var(--navy) 40%,rgba(14,27,58,.15) 75%),url('../images/hero.jpg') right center/auto 100% no-repeat,var(--navy)}
-@media(max-width:767px){.hero{background:linear-gradient(90deg,rgba(14,27,58,.95) 0%,rgba(14,27,58,.6) 100%),url('../images/hero.jpg') right center/auto 100% no-repeat,var(--navy)}}
+.hero{min-height:78vh;color:#fff;background:linear-gradient(90deg,var(--navy) 0%,var(--navy) 40%,rgba(14,27,58,.15) 75%),url('file:///C:/Users/THINKPAD/Desktop/HTML/images/hero.jpg') right center/auto 100% no-repeat,var(--navy)}
+@media(max-width:767px){.hero{background:linear-gradient(90deg,rgba(14,27,58,.95) 0%,rgba(14,27,58,.6) 100%),url('file:///C:/Users/THINKPAD/Desktop/HTML/images/hero.jpg') right center/auto 100% no-repeat,var(--navy)}}
 .hero h1{color:#fff;font-size:clamp(2.2rem,6vw,4.4rem);margin-bottom:1rem}
 .hero h1 em{color:var(--gold);font-style:normal}
 .hero .lead{max-width:480px;margin-bottom:1.8rem}
@@ -124,3 +124,12 @@ a{text-decoration:none}
 /* Longer brand name: scale down on small screens */
 .navbar-brand b{font-size:1.1rem}
 @media(max-width:575px){.navbar-brand b{font-size:.88rem}.navbar-brand small{font-size:.5rem;letter-spacing:1px}.navbar-brand i{font-size:1.5rem}}
+
+/* Social icons (Facebook / Instagram) */
+.social-links{display:flex;gap:.6rem;margin-top:1rem}
+.social-links a{width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid currentColor;color:inherit;transition:transform .2s,opacity .2s;opacity:.85}
+.social-links a:hover{transform:translateY(-2px);opacity:1}
+.contact-info .social-links{margin-top:.25rem}
+.contact-info .social-links a{color:var(--maroon)}
+.footer .social-links a{color:#fff}
+.footer .social-links a:hover{color:var(--gold)}
