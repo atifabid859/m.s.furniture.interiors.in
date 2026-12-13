@@ -5,28 +5,33 @@
 
   /* ----- Static data ----- */
   const categories = [
-    { name: 'Sofa', icon: 'fa-couch', img: 'images/sofa.jpg' },
-    { name: 'Bedroom', icon: 'fa-bed', img: 'images/bedroom.jpg' },
-    { name: 'Dining', icon: 'fa-utensils', img: 'images/dining.jpg' },
-    { name: 'Curtains', label: 'Curtains & Interiors', icon: 'fa-window-maximize', img: 'images/curtains.jpg' }
+    { name: 'Sofa', icon: 'fa-couch', img: 'images/image-1.jpeg' },
+    { name: 'Bedroom', icon: 'fa-bed', img: 'images/image-143.jpeg' },
+    { name: 'Dining', icon: 'fa-utensils', img: 'images/image-132.jpeg' },
+    { name: 'Chairs', icon: 'fa-chair', img: 'images/image-26.jpeg' },
+    { name: 'Curtains', label: 'Curtains & Interiors', icon: 'fa-window-maximize', img: 'images/curtains-1.jpg' }
   ];
   const products = [
-    { id: 1, name: 'L-Shape Corner Sofa', cat: 'Sofa', rating: 5, img: 'images/p-corner-sofa.jpg' },
-    { id: 2, name: 'Three-Seater Sofa Set', cat: 'Sofa', rating: 4.5, img: 'images/p-sofa-set.jpg' },
-    { id: 3, name: 'Designer Cushion Set', cat: 'Sofa', rating: 4.5, img: 'images/p-cushions.jpg' },
-    { id: 4, name: 'Marble Centre Table', cat: 'Sofa', rating: 5, img: 'images/p-centre-table.jpg' },
-    { id: 5, name: 'Upholstered Bed', cat: 'Bedroom', rating: 5, img: 'images/p-bed.jpg' },
-    { id: 6, name: 'Padded Headboard', cat: 'Bedroom', rating: 4.5, img: 'images/p-headboard.jpg' },
-    { id: 7, name: 'Bedside Table & Lamp', cat: 'Bedroom', rating: 4, img: 'images/p-bedside.jpg' },
-    { id: 8, name: 'Luxury Bedding Set', cat: 'Bedroom', rating: 4.5, img: 'images/p-bedding.jpg' },
-    { id: 9, name: 'Six-Seater Dining Set', cat: 'Dining', rating: 5, img: 'images/p-dining-set.jpg' },
-    { id: 10, name: 'Cushioned Dining Chairs', cat: 'Dining', rating: 4, img: 'images/p-dining-chairs.jpg' },
-    { id: 11, name: 'Pendant Lighting', cat: 'Dining', rating: 4.5, img: 'images/p-pendant.jpg' },
-    { id: 12, name: 'Solid Wood Dining Table', cat: 'Dining', rating: 5, img: 'images/p-dining-table.jpg' },
-    { id: 13, name: 'Curtains & Blinds', cat: 'Curtains', rating: 5, img: 'images/p-curtains.jpg' },
-    { id: 14, name: 'Maroon Velvet Curtains', cat: 'Curtains', rating: 4.5, img: 'images/p-velvet-curtains.jpg' },
-    { id: 15, name: 'Custom TV Unit', cat: 'Curtains', rating: 5, img: 'images/p-tv-unit.jpg' },
-    { id: 16, name: 'Sliding Wardrobe', cat: 'Curtains', rating: 4.5, img: 'images/p-wardrobe.jpg' }
+    { id: 1, name: 'L-Shape Corner Sofa', cat: 'Sofa', rating: 5, img: 'images/image-1.jpeg' },
+    { id: 2, name: 'Three-Seater Sofa Set', cat: 'Sofa', rating: 4.5, img: 'images/image-7.jpeg' },
+    { id: 3, name: 'Designer Cushion Set', cat: 'Sofa', rating: 4.5, img: 'images/image-8.jpeg' },
+    { id: 4, name: 'Marble Centre Table', cat: 'Sofa', rating: 5, img: 'images/image-15.jpeg' },
+    { id: 5, name: 'Upholstered Bed', cat: 'Bedroom', rating: 5, img: 'images/Bedroom-1.png' },
+    { id: 6, name: 'Padded Headboard', cat: 'Bedroom', rating: 4.5, img: 'images/image-141.jpeg' },
+    { id: 7, name: 'Bedside Table & Lamp', cat: 'Bedroom', rating: 4, img: 'images/image-143.jpeg' },
+    { id: 8, name: 'Luxury Bedding Set', cat: 'Bedroom', rating: 4.5, img: 'images/image-145.jpeg' },
+    { id: 9, name: 'Six-Seater Dining Set', cat: 'Dining', rating: 5, img: 'images/image-130.jpeg' },
+    { id: 10, name: 'Cushioned Dining Chairs', cat: 'Dining', rating: 4, img: 'images/image-131.jpeg' },
+    { id: 11, name: 'Pendant Lighting', cat: 'Dining', rating: 4.5, img: 'images/image-132.jpeg' },
+    { id: 12, name: 'Solid Wood Dining Table', cat: 'Dining', rating: 5, img: 'images/image-133.jpeg' },
+    { id: 13, name: 'Curtains & Blinds', cat: 'Curtains', rating: 5, img: 'images/curtains-2.jpg' },
+    { id: 14, name: 'Maroon Velvet Curtains', cat: 'Curtains', rating: 4.5, img: 'images/curtains-3.jpg' },
+    { id: 15, name: 'Custom TV Unit', cat: 'Curtains', rating: 5, img: 'images/curtains-4.jpg' },
+    { id: 16, name: 'Sliding Wardrobe', cat: 'Curtains', rating: 4.5, img: 'images/curtains-5.jpg' },
+    { id: 17, name: 'Designer Accent Chair', cat: 'Chairs', rating: 4.5, img: 'images/image-31.jpeg' },
+    { id: 17, name: 'Designer Accent Chair', cat: 'Chairs', rating: 4.5, img: 'images/image-39.jpeg' },
+    { id: 17, name: 'Designer Accent Chair', cat: 'Chairs', rating: 4.5, img: 'images/image-43.jpeg' },
+    { id: 17, name: 'Designer Accent Chair', cat: 'Chairs', rating: 4.5, img: 'images/image-54.jpeg' }
   ];
   const services = [
     ['fa-chair', 'Chairs & Sofa Repairing'], ['fa-bed', 'Mattress & Headboard'],
@@ -48,7 +53,7 @@
 
   /* ----- Render ----- */
   $('#categoryGrid').innerHTML = categories.map(c => `
-    <div class="col-3"><a href="#collection" class="cat-card" data-filter="${c.name}">
+    <div class="col-6 col-md-4 col-lg"><a href="#collection" class="cat-card" data-filter="${c.name}">
       <img src="${c.img}" alt="${c.label || c.name}" loading="lazy">
       <div><i class="fa-solid ${c.icon}"></i><h5>${c.label || c.name}</h5><span class="go"><i class="fa-solid fa-arrow-right"></i></span></div>
     </a></div>`).join('');
